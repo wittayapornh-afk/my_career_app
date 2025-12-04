@@ -1,6 +1,6 @@
 services:
   db:
-    image: mysql:8.0
+    image: mariadb:10.11
     container_name: career_db
     environment:
       MYSQL_DATABASE: career_db
@@ -9,8 +9,6 @@ services:
       MYSQL_PASSWORD: password
     ports:
       - "3306:3306"
-    volumes:
-      - ./db_data:/var/lib/mysql
     networks:
       - app-net
 
@@ -21,8 +19,7 @@ services:
       - "8978:8978"
     depends_on:
       - db
-    volumes:
-      - ./cloudbeaver_data:/opt/cloudbeaver/workspace
+    
     networks:
       - app-net
 
