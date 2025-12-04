@@ -1,0 +1,11 @@
+# เปลี่ยนจาก 18 เป็น 22 (รุ่นล่าสุด) จะได้ NPM ตัวใหม่มาด้วยทันที
+FROM node:22-alpine 
+
+WORKDIR /app
+COPY package*.json ./
+
+# สั่งอัปเดต NPM เป็นตัวล่าสุดจริงๆ (กันเหนียว)
+RUN npm install -g npm@latest
+
+# คำสั่งกันตาย: ถ้าไม่มี node_modules ให้ลงใหม่, ถ้ามีแล้วให้รัน dev
+CMD sh -c "npm install && npm run dev -- --host"

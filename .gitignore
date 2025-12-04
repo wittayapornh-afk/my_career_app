@@ -1,0 +1,20 @@
+# ไม่เอาไลบรารีของ Node.js (มันเยอะและหนักมาก)
+node_modules/
+frontend/node_modules/
+
+# ไม่เอาไฟล์ Database และข้อมูลที่ Docker สร้างมา
+db_data/
+cloudbeaver_data/
+*.sqlite3
+
+# ไม่เอาไฟล์ขยะของ Python
+__pycache__/
+*.pyc
+
+# ไม่เอาไฟล์ Environment (ถ้ามี)
+.env
+.venv
+venv/
+
+# ไม่เอาไฟล์ระบบ
+.DS_Store

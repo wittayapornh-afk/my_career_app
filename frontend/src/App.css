@@ -1,0 +1,94 @@
+/* App.css - MBTI Style */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Prompt', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+.mbti-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Header Style */
+.hero-section {
+  background: linear-gradient(135deg, #4298b4 0%, #8860d0 100%);
+  color: white;
+  padding: 40px 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(136, 96, 208, 0.2);
+  margin-bottom: 30px;
+}
+
+/* Question Card */
+.question-card {
+  background: white;
+  border: none;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.question-card:hover {
+  transform: translateY(-2px);
+}
+
+.question-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #444;
+}
+
+/* The Bubble Scale (จุดเด่น MBTI) */
+.scale-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.scale-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.label-disagree { color: #f44336; }
+.label-agree { color: #00c853; }
+
+.bubble-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* วงกลมเลือกตอบ */
+.bubble {
+  border-radius: 50%;
+  border: 2px solid #e0e0e0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* ขนาดวงกลม (1=ไม่เห็นด้วยมาก ... 5=เห็นด้วยมาก) */
+.bubble-1 { width: 45px; height: 45px; border-color: #f44336; } /* ไม่เห็นด้วยมาก */
+.bubble-2 { width: 35px; height: 35px; border-color: #f44336; }
+.bubble-3 { width: 25px; height: 25px; border-color: #9e9e9e; } /* เฉยๆ */
+.bubble-4 { width: 35px; height: 35px; border-color: #00c853; }
+.bubble-5 { width: 45px; height: 45px; border-color: #00c853; } /* เห็นด้วยมาก */
+
+/* เมื่อถูกเลือก (Active) */
+.bubble-1.active { background-color: #f44336; box-shadow: 0 0 10px rgba(244,67,54,0.4); }
+.bubble-2.active { background-color: #f44336; opacity: 0.7; }
+.bubble-3.active { background-color: #9e9e9e; }
+.bubble-4.active { background-color: #00c853; opacity: 0.7; }
+.bubble-5.active { background-color: #00c853; box-shadow: 0 0 10px rgba(0,200,83,0.4); }
+
+.bubble:hover { transform: scale(1.1); }
